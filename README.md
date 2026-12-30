@@ -25,5 +25,6 @@ https://app.powerbi.com/groups/me/reports/ba5f7173-9220-47f5-bff5-58c965a71aea/6
 
 ## Video demo
 
+https://github.com/user-attachments/assets/5358ff3c-99f7-476e-8fa5-670843d331f2
 
 **Nakiya Ballard**
